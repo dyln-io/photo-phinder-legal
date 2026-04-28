@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photo Phinder — Legal</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #142b1e;
+        --surface: #1b3a28;
+        --text: #f4f7f5;
+        --muted: #d8e0e6;
+        --accent: #4a7c5a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          "SF Pro Text",
+          system-ui,
+          sans-serif;
+        background: linear-gradient(180deg, #21473a 0%, var(--bg) 100%);
+        color: var(--text);
+        min-height: 100vh;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 96px;
+      }
+      header {
+        margin-bottom: 32px;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 4px;
+        letter-spacing: -0.01em;
+      }
+      header p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      nav {
+        display: flex;
+        gap: 16px;
+        margin: 24px 0 32px;
+        flex-wrap: wrap;
+      }
+      nav a {
+        color: var(--text);
+        text-decoration: none;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.06);
+        font-size: 14px;
+      }
+      nav a:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
+      section {
+        background: var(--surface);
+        border-radius: 16px;
+        padding: 24px 28px;
+        margin-bottom: 16px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 0 0 12px;
+        color: #fff;
+      }
+      h3 {
+        font-size: 16px;
+        margin: 18px 0 6px;
+        color: #fff;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0;
+      }
+      li {
+        margin: 4px 0;
+      }
+      a.support {
+        color: #b8e6c7;
+      }
+      footer {
+        margin-top: 32px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Photo Phinder</h1>
+        <p>Legal &amp; privacy</p>
+      </header>
+
+      <nav>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <p><strong>Last updated:</strong> 2026-04-28</p>
+
+        <h3>The short version</h3>
+        <p>
+          Photo Phinder runs entirely on your device. It does not collect,
+          transmit, or share any personal data, photos, or analytics. There is
+          no account, no server, and no tracking.
+        </p>
+
+        <h3>What the app accesses</h3>
+        <ul>
+          <li>
+            <strong>Your Photos library</strong> — only after you grant
+            permission (full or limited). Photos are read on-device by
+            Apple&rsquo;s Vision framework to score and group them. Nothing is
+            uploaded.
+          </li>
+          <li>
+            <strong>Local cache</strong> — analysis results are cached on-device
+            so re-curating the same album is fast. The cache lives in the
+            app&rsquo;s sandboxed Application Support directory and is purged
+            automatically after seven days or when the analysis algorithm
+            changes.
+          </li>
+          <li>
+            <strong>Curation history</strong> — when you save highlights, an
+            entry is appended to a local log so you can revisit it later. You
+            can clear it any time from About &rarr; Clear Curation History.
+          </li>
+        </ul>
+
+        <h3>What the app does NOT do</h3>
+        <ul>
+          <li>No analytics, telemetry, or crash reporting SDKs.</li>
+          <li>No advertising identifiers, no third-party tracking.</li>
+          <li>No accounts, no logins, no cloud sync of your data.</li>
+          <li>
+            No network requests for photo content. The app is fully usable in
+            airplane mode.
+          </li>
+        </ul>
+
+        <h3>Sharing photos</h3>
+        <p>
+          When you tap Share, iOS&rsquo; standard share sheet is used. Where the
+          photos go is governed by the app or service you choose &mdash; not by
+          Photo Phinder.
+        </p>
+
+        <h3>Required reasons API declaration</h3>
+        <p>
+          Per Apple&rsquo;s privacy manifest requirements, Photo Phinder
+          declares one Required Reasons API:
+          <code>NSPrivacyAccessedAPICategoryUserDefaults</code> (reason
+          <code>CA92.1</code>) for storing your in-app preferences such as
+          curation sensitivity and onboarding completion. This is documented in
+          the app&rsquo;s bundled <code>PrivacyInfo.xcprivacy</code>.
+        </p>
+
+        <h3>Children</h3>
+        <p>
+          Photo Phinder is rated 4+ and does not collect any data from anyone,
+          including children.
+        </p>
+
+        <h3>Changes to this policy</h3>
+        <p>
+          If the policy ever changes, the &ldquo;Last updated&rdquo; date above
+          will move and the new version will be published at this same URL
+          before any new app version that depends on the change ships to
+          TestFlight or the App Store.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Questions, bug reports, or feedback:
+          <a class="support" href="mailto:dyln.io@icloud.com"
+            >dyln.io@icloud.com</a
+          >.
+        </p>
+      </section>
+
+      <footer>
+        &copy; 2026 dyln.io &middot;
+        <a
+          href="https://github.com/dyln-io/photo-phinder-legal"
+          style="color: var(--muted)"
+          >source</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
